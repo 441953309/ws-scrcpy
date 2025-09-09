@@ -133,6 +133,7 @@ body.stream {
     width: 3.715rem;
     background-color: var(--control-buttons-bg-color);
     padding-top: 10px;
+    display: none;
 }
 
 .control-button {
